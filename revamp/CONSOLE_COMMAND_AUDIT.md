@@ -427,7 +427,7 @@ Input: `ost`
 
 ```text
 OPENING THE OST PREVIEWS.
-23 tracks, 45-second clips, each with its own cover. Space pauses, N skips, Q quits.
+24 tracks, 45-second clips, each with its own cover. Space pauses, N skips, Q quits.
 ```
 
 Effects: `[{"type":"program","name":"ost"}]`.

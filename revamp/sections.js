@@ -502,7 +502,7 @@
     shot.addEventListener("click", () => { selectedFile = order[at]; showSection("media"); });
     if (!reduceMotion.matches) homeTimer = setInterval(advance, 4200);
     const doors = element("div", "home-doors");
-    for (const [num, name, hint, target] of [["01", "THE GAME", "what it is", "about"], ["02", "STILLS + VIDEO", "framegrabs", "media"], ["03", "SOUNDTRACK", "23 tracks, 45s previews", "soundtrack"], ["04", "DEVLOG", "development updates", "devlog"]]) {
+    for (const [num, name, hint, target] of [["01", "THE GAME", "what it is", "about"], ["02", "STILLS + VIDEO", "framegrabs", "media"], ["03", "SOUNDTRACK", "24 tracks, 45s previews", "soundtrack"], ["04", "DEVLOG", "development updates", "devlog"]]) {
       const door = element("button", "vd-quick home-door"); door.type = "button";
       door.append(element("span", "door-n", num), element("span", "door-name", name), element("span", "door-hint", hint));
       door.addEventListener("click", () => showSection(target));
@@ -525,7 +525,7 @@
     // the prompt shows the directory you are in: a file (about.txt, links.lnk, download.exe ...) leaves you in root:/
     { const p = paths[current] || "", dir = current === "root" || PROGRAMS.includes(current) ? "" : p.endsWith("/") ? p.slice(0, -1) : p.includes("/") ? p.slice(0, p.lastIndexOf("/")) : "";
       document.getElementById("prompt-path").textContent = "root:/" + dir; }
-    document.getElementById("section-count").textContent=current === "media"?"06 FILES":current === "soundtrack"?"23 TRACKS":"";
+    document.getElementById("section-count").textContent=current === "media"?"06 FILES":current === "soundtrack"?"24 TRACKS":"";
     document.getElementById("terminal-output").classList.toggle("is-soundtrack",current === "soundtrack");
     tree.hidden=current !== "media";
     if (window.VDAmbient) window.VDAmbient.setDuck(current === "soundtrack");

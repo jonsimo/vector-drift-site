@@ -46,7 +46,7 @@ Local reload resets the session. No live email submissions or downloads occur in
 
 ## OST preview player (2026-11-06)
 
-`ost` (also `music`, `soundtrack`, "play some music", the **[ LISTEN TO THE OST ]** button in the media heading) opens `ost.exe`, a third console program next to snake and pi. It plays 45-second preview clips of all 23 tracks with each track's own 1024px cover (480px copy). Keys: Space/Enter play-pause, Up/Down or P/N track, Left/Right seek 5 s, +/- volume, Q/Esc quit; the ASCII bar is click-to-seek; rows are clickable; OS media keys and lock-screen art work via the Media Session API.
+`ost` (also `music`, `soundtrack`, "play some music", the **[ LISTEN TO THE OST ]** button in the media heading) opens `ost.exe`, a third console program next to snake and pi. It plays 45-second preview clips of all 24 tracks with each track's own 1024px cover (480px copy). Keys: Space/Enter play-pause, Up/Down or P/N track, Left/Right seek 5 s, +/- volume, Q/Esc quit; the ASCII bar is click-to-seek; rows are clickable; OS media keys and lock-screen art work via the Media Session API.
 
 - Assets: `revamp/ost/NN.mp3` (96 kbps, starts 20% in, 0.4 s fade-in, 2 s fade-out, no embedded art) and `NN.jpg`. About 12.8 MB total. **Full tracks are never shipped.** Rebuild with `revamp/build-ost-previews.sh "<OST folder>"` (it prints the title table that `ost.js` embeds; tracks are ordered alphabetically by file name).
 - Autoplay: allowed only when the visitor typed/clicked to open it. A deep link (`#ost`) or Back lands on "PRESS ENTER OR CLICK A TRACK TO PLAY".

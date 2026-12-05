@@ -33,7 +33,7 @@ test('#ost is a valid program route',()=>{
 test('every track in ost.js has its preview clip and cover on disk, and nothing else is shipped',()=>{
  let tracks;global.window={};global.document={};
  delete require.cache[require.resolve('../ost.js')];require('../ost.js');tracks=global.window.VDOst.TRACKS;delete global.window;delete global.document;
- assert.equal(tracks.length,23);
+ assert.equal(tracks.length,24);
  const dir=path.join(__dirname,'..','ost');
  const expected=[];
  tracks.forEach(([title,secs],i)=>{

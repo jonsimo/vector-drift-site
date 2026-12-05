@@ -29,7 +29,7 @@
     "no matching action found. you can choose a request below or type help": "__NF__",
     "unknown category. try help, help all, or man <command>": "help: unknown category // try: help all",
     "opening the ost previews": "load soundtrack/",
-    "23 tracks, 45-second clips, each with its own cover. space pauses, n skips, esc leaves": "23 tracks // 45s previews // space pause, n next, esc exit",
+    "24 tracks, 45-second clips, each with its own cover. space pauses, n skips, esc leaves": "24 tracks // 45s previews // space pause, n next, esc exit",
     "opening console guide": "load console/reference",
     "channel remains open. session retained": "session retained // close the tab to leave",
     "console folded. progress retained": "console closed",
